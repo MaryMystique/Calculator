@@ -17,17 +17,19 @@ body {
 .calculator {
   background-color: #3f3737;
   border-radius: 15px;
-  padding: 15px;
+  padding: 25px;
+  width: 90%;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  max-width: 380px;
 }
 /* Display */
 .display input {
   width: 100%;
-  height: 70px;
+  height: 80px;
   border: none;
   border-radius: 10px;
   text-align: right;
-  font-size: 2.2rem;
+  font-size: 2.5rem;
   font-weight: bold;
   letter-spacing: 2px;
   padding: 15px 20px;
@@ -39,14 +41,14 @@ body {
 /* Buttons Grid */
 .buttons {
   display: grid;
-  grid-template-columns: repeat(4, 120px);
-  gap: 10px;
-  margin-top: 15px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 20px;
 }
 /* General Button Style */
 .btn {
   height: 70px;
-  font-size: 1.2rem;
+  font-size: 1.4rem;
   border: none;
   border-radius: 10px;
   background-color: rgba(255, 255, 255, 0.1);
@@ -85,15 +87,32 @@ body {
   grid-column: span 2;
 }
 /* Responsive tweaks */
-@media (max-width: 400px) {
+@media (max-width: 600px) {
   .calculator {
-    width: 90%;
+   padding: 20px;
+   max-width: 95%;
   }
   .display input {
-    font-size: 1.6rem;
+    font-size: 2rem;
+    height: 70px;
+  }
+  .btn {
+    font-size: 1.2rem;
+    height: 60px;
+  }
+  .buttons {
+    grid-template-columns: repeat (4, 1fr);
+    gap: 10px;
+  }
+} 
+
+ @media (max-width: 400px) {
+  .display input {
+    font-size: 1.8rem;
+    height: 60px;
   }
   .btn {
     font-size: 1rem;
-    padding: 16px;
+    height: 55px;
   }
-} 
+}
